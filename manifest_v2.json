@@ -3,14 +3,16 @@
     "id": "xyz.bksystem.qjm",
     "restype": "quick_app",
     "name": "取件码Pro",
-    "description": "取件码 Pro 是一款专为腕上设备设计的取件码助手。绑定后自动同步快递信息，把快递公司、完整运单号、取件码集中显示在大字号卡片上，驿站货架号与丰巢柜机号等等机柜一并呈现，翻页即可查看多个待取包裹。\n\n- 扫码配对：手机扫一扫手表上的二维码，授权插件即同步。\n- 离线可用：数据本地缓存，eSIM设备联网更新、手机不在身边也能亮码取件。\n- 场景适配：内置校园住宿生模式，支持亲情号代收同步，手机上交也不影响取件。\n- 多平台兼容：顺丰、中通、韵达等主流快递统一收进一块表。",
+    "description": "取件码 Pro 是一款专为腕上设备设计的取件码助手。绑定后自动同步快递信息，把快递公司、完整运单号、取件码集中显示在大字号卡片上，驿站货架号与柜机号，等等机柜一并呈现，翻页即可查看多个待取包裹。\n\n- 插件配对：利用AstroBox插件传输快递网购平台账号授权。\n- 离线可用：数据本地缓存，eSIM设备联网更新、手机不在身边也能亮码取件。\n- 场景适配：符合校园住宿生模式，手机上交也不影响取件。\n- 多平台兼容：拼多多/淘宝/京东\n- 多快递公司：顺丰/邮政/圆通/极兔等等",
     "preview": [
-      "media/屏幕截图 2026-11-22 094648.png",
-      "media/65d159d363af7a211acda2e3eb1cba8d (2) (1) (1).png",
-      "media/454c6e623078108e133ec8026e54175b (2).png"
+      "media/26dfd6e0-2e65-4b20-852c-fd36380d1a71.png",
+      "media/preview-2.png",
+      "media/preview-3.png",
+      "media/preview-4.png",
+      "media/preview-5.png"
     ],
-    "icon": "media/屏幕截图 2026-11-22 092747.png",
-    "cover": "media/屏幕截图 2026-11-21 205534.png",
+    "icon": "media/icon.png",
+    "cover": "media/c2f7f67a-893f-4f23-b473-7ab4fae446a9.png",
     "author": [
       {
         "name": "BK666",
@@ -18,15 +20,29 @@
       }
     ]
   },
-  "links": [],
+  "links": [
+    {
+      "title": "下载获取凭证APK",
+      "url": "https://wwbcn.lanzout.com/itOlc4hne46j",
+      "icon": "download"
+    }
+  ],
   "downloads": {
     "xmrw5xring": {
-      "version": "2.3.5",
-      "file_name": "downloads/xyz.bksystem.qjm.release.2.3.5.rpk",
-      "versionCode": 17
+      "version": "3.1.4",
+      "file_name": "downloads/xyz.bksystem.qjm.release.3.1.4.rpk",
+      "versionCode": 41
     }
   },
   "ext": {
-    "enableAstroBoxCreatorFeatures": true
+    "enableAstroBoxCreatorFeatures": true,
+    "bundledResources": {
+      "required": [
+        {
+          "type": "plugin",
+          "id": "取件码面板"
+        }
+      ]
+    }
   }
 }
