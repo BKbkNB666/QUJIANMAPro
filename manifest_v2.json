@@ -25,13 +25,33 @@
       "title": "下载获取凭证APK",
       "url": "https://pub-6f31ab8e9160439fb752cd40121add32.r2.dev/%E5%8F%96%E4%BB%B6%E7%A0%81ProApk/qjm-pro-2.0.2.apk",
       "icon": "download"
+    },
+    {
+      "title": "QQ群",
+      "url": "https://qun.qq.com/universal-share/share?ac=1&authKey=a2M15kdpNTPoLIYwxceuM3c3Qd7k56yLISHiyrQ3QF1O%2B%2Fxiz4RX7gP3Ojcq9Zot&busi_data=eyJncm91cENvZGUiOiIxMTI3MzY2NjA4IiwidG9rZW4iOiI0L29DalFQcE54OGJjMFhZMzBtTGdLVUlCU1RiQUpPMU9JN3Y5OHM1NTJVSUZUVVE4d1NFQlVuci9pVzVic0RUIiwidWluIjoiNzQyNDE5NjgwIn0%3D&data=kv6z-2L1BZlJT5QoaXo0fv9s9TFQkfIV9hCVgvIV4D1V3p4CqgPsyYaKrz-oxCLvYxfMh6tGfGHo8tfmBzsRDw&svctype=4&tempid=h5_group_info",
+      "icon": "chat"
+    },
+    {
+      "title": "购买此程序",
+      "url": "https://qjm.bksystem.xyz/buy?resource=xyz.bksystem.qjm",
+      "icon": "link"
     }
   ],
   "downloads": {
     "xmrw5xring": {
-      "version": "3.1.4",
-      "file_name": "downloads/xyz.bksystem.qjm.release.3.1.4.rpk",
-      "versionCode": 41
+      "version": "3.2.0",
+      "file_name": "downloads/xyz.bksystem.qjm.release.3.2.0.rpk",
+      "versionCode": 42
+    },
+    "xmws3": {
+      "version": "3.2.0",
+      "file_name": "downloads/qjm-S3eSIM-3.2.0.rpk",
+      "versionCode": 42
+    },
+    "xmws4": {
+      "version": "3.2.0",
+      "file_name": "downloads/qjm-S4eSIM-3.2.0.rpk",
+      "versionCode": 42
     }
   },
   "ext": {
