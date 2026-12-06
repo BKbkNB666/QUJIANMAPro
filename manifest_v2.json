@@ -3,7 +3,7 @@
     "id": "xyz.bksystem.qjm",
     "restype": "quick_app",
     "name": "取件码Pro",
-    "description": "取件码 Pro 是一款专为腕上设备设计的取件码助手。绑定后自动同步快递信息，把快递公司、完整运单号、取件码集中显示在大字号卡片上，驿站货架号与柜机号，等等机柜一并呈现，翻页即可查看多个待取包裹。\n\n- 插件配对：利用AstroBox插件传输快递网购平台账号授权。\n- 离线可用：数据本地缓存，eSIM设备联网更新、手机不在身边也能亮码取件。\n- 场景适配：符合校园住宿生模式，手机上交也不影响取件。\n- 多平台兼容：拼多多/淘宝/京东\n- 多快递公司：顺丰/邮政/圆通/极兔等等\n\n现已更新V3.30版本\n-已经上线部分无eSIM设备，与手机连接时更新物流信息\n\n使用方法：\n一、手机端：\n1.这边建议下载APK端进行账号凭证获取（因为手机插件内经过多个版本优化仍无法修复无法读取凭证问题）\n2.在插件端点击启动取件码ProApk\n3.在Apk端分别获取各个平台账号凭证之后，点击底部推送全部到插件\n4.回到插件端先点击重新下发身份到手表再点击凭证全部推送至手表（两个都要点）\n5.检查手表端是否有插件传输过来的凭证\n二、\n1.在插件端分别获取各个平台账号凭证\n2.点击底部推送全部到插件\n3.插件端先点击重新下发身份到手表再点击凭证全部推送至手表（两个都要点）\n4.检查手表端是否有插件传输过来的凭证\n\n未来规划：\n1.逐步增加更多平台\n\n注:此程序有问题请联系客服\n请极度小心使用规范，不规范使用易导致风控，我们建议住校生在周末去学校前绑定好账号（有eSIM设备）",
+    "description": "取件码 Pro 是一款专为腕上设备设计的取件码助手。绑定后自动同步快递信息，把快递公司、完整运单号、取件码集中显示在大字号卡片上，驿站货架号与柜机号，等等机柜一并呈现，翻页即可查看多个待取包裹。\n注:只限有eSIM设备购买，强行下单，不予理会\n 只限有eSIM设备购买，强行下单，不予理会\n 只限有eSIM设备购买，强行下单，不予理会\n- 插件配对：利用AstroBox插件传输快递网购平台账号授权。\n- 离线可用：数据本地缓存，eSIM设备联网更新、手机不在身边也能亮码取件。\n- 场景适配：符合校园住宿生模式，手机上交也不影响取件。\n- 多平台兼容：拼多多/淘宝/京东\n- 多快递公司：顺丰/邮政/圆通/极兔等等\n\n现已更新V3.30版本\n-已经上线部分无eSIM设备，与手机连接时更新物流信息\n\n使用方法：\n一、手机端：\n1.这边建议下载APK端进行账号凭证获取（因为手机插件内经过多个版本优化仍无法修复无法读取凭证问题）\n2.在插件端点击启动取件码ProApk\n3.在Apk端分别获取各个平台账号凭证之后，点击底部推送全部到插件\n4.回到插件端先点击重新下发身份到手表再点击凭证全部推送至手表（两个都要点）\n5.检查手表端是否有插件传输过来的凭证\n二、\n1.在插件端分别获取各个平台账号凭证\n2.点击底部推送全部到插件\n3.插件端先点击重新下发身份到手表再点击凭证全部推送至手表（两个都要点）\n4.检查手表端是否有插件传输过来的凭证\n\n未来规划：\n1.逐步增加更多平台\n\n注:此程序有问题请联系客服\n请极度小心使用规范，不规范使用易导致风控，我们建议住校生在周末去学校前绑定好账号（有eSIM设备）",
     "preview": [
       "media/26dfd6e0-2e65-4b20-852c-fd36380d1a71.png",
       "media/preview-2.png",
@@ -44,44 +44,44 @@
   ],
   "downloads": {
     "xmrw5xring": {
-      "version": "3.3.0",
-      "file_name": "downloads/xyz.bksystem.qjm.release.3.3.0.rpk",
-      "versionCode": 43
+      "version": "3.4.0",
+      "file_name": "downloads/xyz.bksystem.qjm.release.3.4.0.rpk",
+      "versionCode": 44
     },
     "xmws3": {
-      "version": "3.3.0",
-      "file_name": "downloads/qjm-S3eSIM-3.3.0.rpk",
-      "versionCode": 43
+      "version": "3.4.0",
+      "file_name": "downloads/xyz.bksystem.qjm.release.3.4.0.rpk",
+      "versionCode": 44
     },
     "xmws4": {
-      "version": "3.3.0",
-      "file_name": "downloads/qjm-S4eSIM-3.3.0.rpk",
-      "versionCode": 43
+      "version": "3.4.0",
+      "file_name": "downloads/xyz.bksystem.qjm.release.3.4.0.rpk",
+      "versionCode": 44
     },
     "xmb9p": {
-      "version": "3.3.0",
-      "file_name": "downloads/qjm-Band9Pro-3.3.0.rpk",
-      "versionCode": 43
+      "version": "3.4.0",
+      "file_name": "downloads/qjm-Band9Pro-3.4.0.rpk",
+      "versionCode": 44
     },
     "xmb10p": {
-      "version": "3.3.0",
-      "file_name": "downloads/qjm-Band10Pro-3.3.0.rpk",
-      "versionCode": 43
+      "version": "3.4.0",
+      "file_name": "downloads/qjm-Band9Pro-3.4.0.rpk",
+      "versionCode": 44
     },
     "xmb10": {
-      "version": "3.3.0",
-      "file_name": "downloads/qjm-Band10-3.3.0.rpk",
-      "versionCode": 43
+      "version": "3.4.0",
+      "file_name": "downloads/qjm-Band10-3.4.0.rpk",
+      "versionCode": 44
     },
     "xmb9": {
-      "version": "3.3.0",
-      "file_name": "downloads/qjm-Band9-3.3.0 .rpk",
-      "versionCode": 43
+      "version": "3.4.0",
+      "file_name": "downloads/xyz.bksystem.qjm.release.3.4.0.rpk",
+      "versionCode": 44
     }
   },
   "ext": {
     "forceUpdate": {
-      "version": "3.3.0",
+      "version": "3.4.0",
       "strategy": "prompt",
       "reason": "1.修复UI显示不完全问题\n2.修复了一些bug\n3.增加新版本优化"
     },
