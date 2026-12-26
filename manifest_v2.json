@@ -12,7 +12,7 @@
       "media/preview-5.png"
     ],
     "icon": "media/icon.png",
-    "cover": "media/640dff729c455e895357c2409a3a9509.png",
+    "cover": "media/取件码Pro-封面-极简大字版.png",
     "author": [
       {
         "name": "BK666",
@@ -60,20 +60,25 @@
     },
     "xmb9p": {
       "version": "3.7.2",
-      "file_name": "downloads/qjm-Band9Pro-3.7.2.rpk",
+      "file_name": "downloads/xyz.bksystem.qjm.release.3.7.2.rpk",
       "versionCode": 49
     },
     "xmb10p": {
       "version": "3.7.2",
-      "file_name": "downloads/qjm-Band9Pro-3.7.2.rpk",
+      "file_name": "downloads/xyz.bksystem.qjm.release.3.7.2.rpk",
       "versionCode": 49
     },
     "xmb10": {
       "version": "3.7.2",
-      "file_name": "downloads/qjm-Band10-3.7.2.rpk",
+      "file_name": "downloads/xyz.bksystem.qjm.release.3.7.2.rpk",
       "versionCode": 49
     },
     "xmb9": {
+      "version": "3.7.2",
+      "file_name": "downloads/xyz.bksystem.qjm.release.3.7.2.rpk",
+      "versionCode": 49
+    },
+    "xmws5": {
       "version": "3.7.2",
       "file_name": "downloads/xyz.bksystem.qjm.release.3.7.2.rpk",
       "versionCode": 49
