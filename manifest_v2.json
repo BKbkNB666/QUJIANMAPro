@@ -44,46 +44,45 @@
   ],
   "downloads": {
     "xmrw5xring": {
-      "version": "3.4.0",
-      "file_name": "downloads/xyz.bksystem.qjm.release.3.4.0.rpk",
-      "versionCode": 44
+      "version": "3.7.2",
+      "file_name": "downloads/xyz.bksystem.qjm.release.3.7.2.rpk",
+      "versionCode": 49
     },
     "xmws3": {
-      "version": "3.4.0",
-      "file_name": "downloads/xyz.bksystem.qjm.release.3.4.0.rpk",
-      "versionCode": 44
+      "version": "3.7.2",
+      "file_name": "downloads/xyz.bksystem.qjm.release.3.7.2.rpk",
+      "versionCode": 49
     },
     "xmws4": {
-      "version": "3.4.0",
-      "file_name": "downloads/xyz.bksystem.qjm.release.3.4.0.rpk",
-      "versionCode": 44
+      "version": "3.7.2",
+      "file_name": "downloads/xyz.bksystem.qjm.release.3.7.2.rpk",
+      "versionCode": 49
     },
     "xmb9p": {
-      "version": "3.4.0",
-      "file_name": "downloads/qjm-Band9Pro-3.4.0.rpk",
-      "versionCode": 44
+      "version": "3.7.2",
+      "file_name": "downloads/qjm-Band9Pro-3.7.2.rpk",
+      "versionCode": 49
     },
     "xmb10p": {
-      "version": "3.4.0",
-      "file_name": "downloads/qjm-Band9Pro-3.4.0.rpk",
-      "versionCode": 44
+      "version": "3.7.2",
+      "file_name": "downloads/qjm-Band9Pro-3.7.2.rpk",
+      "versionCode": 49
     },
     "xmb10": {
-      "version": "3.4.0",
-      "file_name": "downloads/qjm-Band10-3.4.0.rpk",
-      "versionCode": 44
+      "version": "3.7.2",
+      "file_name": "downloads/qjm-Band10-3.7.2.rpk",
+      "versionCode": 49
     },
     "xmb9": {
-      "version": "3.4.0",
-      "file_name": "downloads/xyz.bksystem.qjm.release.3.4.0.rpk",
-      "versionCode": 44
+      "version": "3.7.2",
+      "file_name": "downloads/xyz.bksystem.qjm.release.3.7.2.rpk",
+      "versionCode": 49
     }
   },
   "ext": {
     "forceUpdate": {
-      "version": "3.4.0",
-      "strategy": "prompt",
-      "reason": "1.修复UI显示不完全问题\n2.修复了一些bug\n3.增加新版本优化"
+      "version": "3.7.2",
+      "strategy": "silent"
     },
     "enableAstroBoxCreatorFeatures": true,
     "bundledResources": {
