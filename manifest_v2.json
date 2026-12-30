@@ -44,50 +44,51 @@
   ],
   "downloads": {
     "xmrw5xring": {
-      "version": "3.7.2",
-      "file_name": "downloads/xyz.bksystem.qjm.release.3.7.2.rpk",
-      "versionCode": 49
+      "version": "3.8.1",
+      "file_name": "downloads/xyz.bksystem.qjm.release.3.8.1.rpk",
+      "versionCode": 52
     },
     "xmws3": {
-      "version": "3.7.2",
-      "file_name": "downloads/xyz.bksystem.qjm.release.3.7.2.rpk",
-      "versionCode": 49
+      "version": "3.8.1",
+      "file_name": "downloads/qjm-S3eSIM-3.8.1.rpk",
+      "versionCode": 52
     },
     "xmws4": {
-      "version": "3.7.2",
-      "file_name": "downloads/xyz.bksystem.qjm.release.3.7.2.rpk",
-      "versionCode": 49
+      "version": "3.8.1",
+      "file_name": "downloads/qjm-S3eSIM-3.8.1.rpk",
+      "versionCode": 52
     },
     "xmb9p": {
-      "version": "3.7.2",
-      "file_name": "downloads/xyz.bksystem.qjm.release.3.7.2.rpk",
-      "versionCode": 49
+      "version": "3.8.1",
+      "file_name": "downloads/qjm-Band9Pro-3.8.1.rpk",
+      "versionCode": 52
     },
     "xmb10p": {
-      "version": "3.7.2",
-      "file_name": "downloads/xyz.bksystem.qjm.release.3.7.2.rpk",
-      "versionCode": 49
+      "version": "3.8.1",
+      "file_name": "downloads/qjm-Band9Pro-3.8.1.rpk",
+      "versionCode": 52
     },
     "xmb10": {
-      "version": "3.7.2",
-      "file_name": "downloads/xyz.bksystem.qjm.release.3.7.2.rpk",
-      "versionCode": 49
+      "version": "3.8.1",
+      "file_name": "downloads/qjm-Band10-3.8.1.rpk",
+      "versionCode": 52
     },
     "xmb9": {
-      "version": "3.7.2",
-      "file_name": "downloads/xyz.bksystem.qjm.release.3.7.2.rpk",
-      "versionCode": 49
+      "version": "3.8.1",
+      "file_name": "downloads/qjm-Band10-3.8.1.rpk",
+      "versionCode": 52
     },
     "xmws5": {
-      "version": "3.7.2",
-      "file_name": "downloads/xyz.bksystem.qjm.release.3.7.2.rpk",
-      "versionCode": 49
+      "version": "3.8.1",
+      "file_name": "downloads/qjm-S5eSIM-3.8.1.rpk",
+      "versionCode": 52
     }
   },
   "ext": {
     "forceUpdate": {
-      "version": "3.7.2",
-      "strategy": "silent"
+      "version": "3.8.1",
+      "strategy": "prompt",
+      "reason": "修复了小米watch 5 esim在Astrobox获取激活问题"
     },
     "enableAstroBoxCreatorFeatures": true,
     "bundledResources": {
